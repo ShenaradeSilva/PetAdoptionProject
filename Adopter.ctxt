@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Adopter
+comment1.params=id\ name\ contactNumber\ adoptionPreferences
+comment1.target=Adopter(int,\ java.lang.String,\ java.lang.String,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getPreferences()
+comment3.params=contactNumber
+comment3.target=void\ setContactNumber(java.lang.String)
+comment4.params=adoptionPreferences
+comment4.target=void\ setAdoptionPreferences(java.lang.String)
+comment5.params=pet
+comment5.target=void\ adopt(Pet)
+comment6.params=
+comment6.target=void\ makeSound()
+comment7.params=
+comment7.target=java.lang.String\ toString()
+numComments=8

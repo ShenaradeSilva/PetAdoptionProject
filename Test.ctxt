@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Test
+comment1.params=
+comment1.target=Test()
+comment2.params=
+comment2.target=void\ petSpecies()
+comment3.params=petId\ adopterId
+comment3.target=void\ adopt(int,\ int)
+comment4.params=adopter\ pet
+comment4.target=void\ handleInvalidAdoption(Adopter,\ Pet)
+comment5.params=pet\ adopter
+comment5.target=void\ handleSuccessfulAdoption(Pet,\ Adopter)
+comment6.params=petId
+comment6.target=void\ handleUnavailablePet(int)
+comment7.params=petId
+comment7.target=Pet\ findPet(int)
+comment8.params=adopterId
+comment8.target=Adopter\ findAdopter(int)
+numComments=9
